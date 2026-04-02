@@ -1,4 +1,4 @@
-from django.shortcuts import render
+gitfrom django.shortcuts import render
 from django.db.models import Sum, Count
 from django.db.models.functions import TruncMonth
 from clientes.models import Cliente
